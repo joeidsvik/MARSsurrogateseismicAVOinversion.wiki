@@ -1,6 +1,7 @@
 Repository provides code and data related to the paper: Auestad, K.S., Mai, T.T., Spremic, M. and Eidsvik, J., 2024. A practical and efficient approach for Bayesian reservoir inversion: Insights from the Alvheim field data.
 
 --- Paper abstract ----
+
 Stochastic reservoir characterization relies on careful integration of geological modelling and geophysical data, enabling prediction and uncertainty quantification for reservoir decision-making. 
 In this paper, we address some of the computational challenges associated with Bayesian reservoir characterization, focusing on key obstacles: demanding geophysical forward modelling, the high dimensionality of spatial variables and effective posterior sampling of reservoir variables given geophysical data and well information. 
 Leveraging a pseudo-Bayesian approach, we replace the intricate forward model for seismic amplitude-versus-offset data with a computationally efficient multivariate adaptive regression splines method, resulting in a 34-times acceleration in computations. 
